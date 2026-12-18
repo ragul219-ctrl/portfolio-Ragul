@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B0C14"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg2)"/>
+  <circle cx="160" cy="390" r="160" fill="#3B82F6" fill-opacity="0.14"/>
+  <rect x="64" y="64" width="672" height="352" rx="22" fill="#10131E" stroke="rgba(255,255,255,0.1)"/>
+  <text x="104" y="114" fill="#38BDF8" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">PROJECT 02 • VISUAL PLACEHOLDER</text>
+  <text x="104" y="148" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">AI BANKING MANAGEMENT SYSTEM</text>
+  <rect x="104" y="182" width="184" height="190" rx="14" fill="#161B2A" stroke="#3B82F6" stroke-opacity="0.35"/>
+  <text x="126" y="216" fill="#D7E2EA" font-family="sans-serif" font-size="13" font-weight="700">AI FRAUD SHIELD</text>
+  <rect x="126" y="236" width="140" height="12" rx="6" fill="#1E293B"/>
+  <rect x="126" y="236" width="108" height="12" rx="6" fill="#38BDF8"/>
+  <rect x="126" y="266" width="140" height="12" rx="6" fill="#1E293B"/>
+  <rect x="126" y="266" width="84" height="12" rx="6" fill="#8B5CF6"/>
+  <text x="126" y="346" fill="#94A3B8" font-family="sans-serif" font-size="12">Anomaly &amp; Ledger Checks</text>
+  <rect x="308" y="182" width="388" height="190" rx="14" fill="#161B2A" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <text x="332" y="216" fill="#A78BFA" font-family="sans-serif" font-size="13" font-weight="700">DEVOPS CONTAINERIZED PIPELINE</text>
+  <rect x="332" y="242" width="102" height="44" rx="10" fill="#1E2438" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="383" y="269" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">Python API</text>
+  <rect x="454" y="242" width="102" height="44" rx="10" fill="#1E2438" stroke="#8B5CF6" stroke-opacity="0.5"/>
+  <text x="505" y="269" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">Docker</text>
+  <rect x="576" y="242" width="98" height="44" rx="10" fill="#1E2438" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <text x="625" y="269" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">K8s + MySQL</text>
+  <text x="332" y="346" fill="#94A3B8" font-family="sans-serif" font-size="12">Customers • Accounts • Transfers • Analytics</text>
+</svg>

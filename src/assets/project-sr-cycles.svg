@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18122B"/>
+      <stop offset="100%" stop-color="#0C0E17"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="120" y1="120" x2="680" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg1)"/>
+  <circle cx="620" cy="110" r="140" fill="#8B5CF6" fill-opacity="0.16"/>
+  <rect x="64" y="64" width="672" height="352" rx="22" fill="#10121C" stroke="rgba(255,255,255,0.1)"/>
+  <text x="104" y="114" fill="#A78BFA" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">PROJECT 01 • VISUAL PLACEHOLDER</text>
+  <text x="104" y="148" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">SR CYCLES — VOICE REHAB TELEMETRY</text>
+  <rect x="104" y="182" width="270" height="190" rx="16" fill="#161927" stroke="#3B82F6" stroke-opacity="0.35"/>
+  <circle cx="239" cy="264" r="56" stroke="url(#acc1)" stroke-width="6" stroke-dasharray="260 90"/>
+  <text x="239" y="270" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="700">ESP32 + AI</text>
+  <text x="239" y="346" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="12">Adaptive Motorized Torque Control</text>
+  <rect x="400" y="182" width="296" height="84" rx="14" fill="#161927" stroke="rgba(255,255,255,0.08)"/>
+  <text x="424" y="214" fill="#38BDF8" font-family="sans-serif" font-size="12" font-weight="700">VOICE COMMAND MODULE</text>
+  <path d="M424 242 H450 L460 226 L472 252 L484 222 L496 248 L508 234 L520 242 H670" stroke="#A855F7" stroke-width="3" stroke-linecap="round"/>
+  <rect x="400" y="286" width="296" height="86" rx="14" fill="#161927" stroke="rgba(255,255,255,0.08)"/>
+  <text x="424" y="318" fill="#A78BFA" font-family="sans-serif" font-size="12" font-weight="700">STARTUP SPARK 2025 • FIRST PLACE</text>
+  <text x="424" y="346" fill="#D7E2EA" font-family="sans-serif" font-size="14">IoT LCD Display &amp; Physiotherapy Modes</text>
+</svg>

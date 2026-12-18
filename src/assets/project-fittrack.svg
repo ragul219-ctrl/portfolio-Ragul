@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0B11"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg5)"/>
+  <rect x="64" y="64" width="672" height="352" rx="22" fill="#10131D" stroke="rgba(255,255,255,0.1)"/>
+  <text x="104" y="114" fill="#A78BFA" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="2">PROJECT 05 • VISUAL PLACEHOLDER</text>
+  <text x="104" y="148" fill="#FFFFFF" font-family="sans-serif" font-size="24" font-weight="700">FITTRACK — HABIT &amp; ACTIVITY TRACKER</text>
+  <rect x="104" y="182" width="184" height="190" rx="14" fill="#161A29" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="308" y="182" width="184" height="190" rx="14" fill="#161A29" stroke="#8B5CF6" stroke-opacity="0.35"/>
+  <rect x="512" y="182" width="184" height="190" rx="14" fill="#161A29" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="196" y="274" text-anchor="middle" fill="#D7E2EA" font-family="sans-serif" font-size="14" font-weight="700">Daily Habits</text>
+  <text x="400" y="274" text-anchor="middle" fill="#A78BFA" font-family="sans-serif" font-size="14" font-weight="700">Activity Log</text>
+  <text x="604" y="274" text-anchor="middle" fill="#38BDF8" font-family="sans-serif" font-size="14" font-weight="700">Zoho Creator</text>
+</svg>
